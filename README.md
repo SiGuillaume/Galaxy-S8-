@@ -1,37 +1,26 @@
-```markdown
 # Procédure de Contournement FRP
 
 ---
 ## **Liens Utiles**
-- [Site Team Ziba](https://www.teamziba.com/)
-- [Télécharger Android Utility FRP Bypass Tool v1.92](https://www.teamziba.com/android-utility-frp-bypass-tool-v-192-latest-download/)
-- [ADB et Fastboot (XDA Developers)](https://www.xda-developers.com/google-releases-separate-adb-and-fastboot-binary-downloads/)
-- [Tutoriel Vidéo YouTube](https://www.youtube.com/watch?v=yJwq6uwRFjA)
+- [Team Ziba](https://www.teamziba.com/)
+- [Téléchargement Android Utility FRP Bypass Tool v1.92](https://www.teamziba.com/android-utility-frp-bypass-tool-v-192-latest-download/)
+- [ADB et Fastboot officiels (XDA)](https://www.xda-developers.com/google-releases-separate-adb-and-fastboot-binary-downloads/)
+- [Tutoriel vidéo YouTube](https://www.youtube.com/watch?v=yJwq6uwRFjA)
 
 ---
-## **Étapes**
+## **Procédure**
 
 ### **Sur le téléphone**
-- **Composer en appel d'urgence** : `#*08*#`
+- **Appel d'urgence** : Composer `#*08*#`
 
 ### **Sur le PC**
-```
-Android Utility pro V192
-├── Android
-│   ├── Main
-│   ├── ADB
-│   └── ADB G-Lock
-│       *(Autoriser ADB sur le téléphone)*
-└── Samsung
-    └── Samsung Enabled ADB (MTP)
-```
+- **Structure de l'outil :**
+  - Android Utility pro V192
+    - **Android**
+      - Main
+      - ADB
+      - ADB G-Lock *(autoriser ADB sur le téléphone)*
+    - **Samsung**
+      - Samsung Enabled ADB (MTP)
 
 **Objectif** : Supprimer la protection FRP
-```
-
-
-      
-    
-    
-
-
