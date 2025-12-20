@@ -37,8 +37,8 @@ Packages Names
 
 
 ### **Commandes ADB**
-  adb devices
-    adb shell pm list packages
-      adb shell pm uninstall -k --user 0 <nom du package>
+ - adb devices
+   - adb shell pm list packages
+     - adb shell pm uninstall -k --user 0 <nom du package>
 
 
