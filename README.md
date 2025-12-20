@@ -32,4 +32,7 @@ Supprimer les packages avec le .bat
 ### **REVANCED**
 https://bigbudone.com/posts/youtube-revanced-manager-the-best-guide-for-dummies/
 
+### **Applis Utiles**
+Packages Names 
+
 
