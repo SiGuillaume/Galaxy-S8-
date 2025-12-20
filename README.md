@@ -26,7 +26,7 @@
 **Objectif** : Supprimer la protection FRP
 
 Dark Themes 
-Supprimé les packages avec le .bat
+Supprimer les packages avec le .bat
 **Objectif** : Plus rapide,leger
 
 ### **REVANCED**
